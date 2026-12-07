@@ -1,0 +1,11 @@
+class,dataset,label,correct,total
+Safe carrying,1,safe,4,4
+Closed panel cover,1,safe,2,2
+Safe walkway,1,safe,2,2
+Authorised intervention,1,safe,3,4
+Normal,2,safe,14,23
+Hazard,2,unsafe,14,27
+Unauthorised intervention,1,unsafe,2,5
+Carrying overload with forklift,1,unsafe,1,4
+Safe walkway violation,1,unsafe,5,20
+Opened panel cover,1,unsafe,1,9

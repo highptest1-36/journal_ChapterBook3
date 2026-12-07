@@ -1,0 +1,5 @@
+cutoff,mean_share_of_top_passages_with_similarity_at_least_0.3
+1,1.0
+3,0.993
+5,0.98
+10,0.932

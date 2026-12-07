@@ -1,0 +1,7 @@
+query_type,queries,mean_top_similarity,mean_passages_above_0.3_in_top5,mean_time_ms
+operating procedure,10,0.668,5.0,52.7
+general safety,10,0.596,5.0,42.9
+domain specific,10,0.556,4.7,43.7
+incident and anomaly,10,0.503,5.0,40.8
+cross-domain,10,0.464,4.8,46.2
+all,50,0.557,4.9,45.3

@@ -1,0 +1,4 @@
+variant,accuracy_pct,f1,tp,fp,tn,fn,answers_citing_a_standard_pct,mean_words,mean_latency_s
+VLM only,50.0,0.375,3,3,7,7,5,102,15.4
+VLM and LLM,50.0,0.444,4,4,6,6,60,167,22.5
+"VLM, retrieval and LLM",45.0,0.353,3,4,6,7,65,177,30.9

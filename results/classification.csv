@@ -1,0 +1,9 @@
+protocol,model_or_configuration,samples,unsafe,safe,accuracy_pct,balanced_accuracy_pct,precision_pct,recall_pct,specificity_pct,f1,tp,fp,tn,fn,time_per_sample_s
+"balanced manifest, 30 images",Moondream 1.8B,30,15,15,53.3,53.3,66.7,13.3,93.3,0.222,2,1,14,13,1.31
+"balanced manifest, 30 images",Qwen2.5-VL 3B,30,15,15,53.3,53.3,51.7,100.0,6.7,0.682,15,14,1,0,56.16
+"balanced manifest, 30 images",constant unsafe (reference),30,15,15,50.0,50.0,50.0,100.0,0.0,0.667,15,15,0,0,
+"headless manifest, 24 images",Moondream 1.8B,24,12,12,54.2,54.2,66.7,16.7,91.7,0.267,2,1,11,10,1.4
+"headless manifest, 24 images",Qwen2.5-VL 3B,24,12,12,54.2,54.2,52.2,100.0,8.3,0.686,12,11,1,0,56.11
+"extended run, 100 images",Moondream 1.8B,100,65,35,48.0,53.4,69.7,35.4,71.4,0.469,23,10,25,42,
+"safety first, 30 videos","Moondream 1.8B, three frames, any unsafe",30,23,7,76.7,50.0,76.7,100.0,0.0,0.868,23,7,0,0,3.72
+"balanced configuration, 30 images","Moondream 1.8B, three prompts, majority vote",30,15,15,63.3,63.3,61.1,73.3,53.3,0.667,11,7,8,4,6.66

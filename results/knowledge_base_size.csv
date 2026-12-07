@@ -1,0 +1,6 @@
+passages,mean_top_similarity,mean_passages_above_0.3_in_top5,index_search_time_ms
+10,0.461,2.3,0.09
+25,0.48,3.5,0.09
+50,0.586,4.7,0.1
+100,0.589,4.7,0.11
+188,0.612,5.0,0.12

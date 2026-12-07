@@ -1,0 +1,5 @@
+step,mean_end_to_end_latency_s
+both models on CPU,155.9
+language model on GPU,99.3
+"both models on GPU, sequential loading",26.4
+headless session,7.99

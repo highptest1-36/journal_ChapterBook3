@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite the manuscript below."
+title: "Offline workplace safety assistance on an 8 GB edge device: companion repository"
+type: dataset
+authors:
+  - family-names: Ha
+    given-names: Cao-Phuc
+    email: caophucai@gmail.com
+    affiliation: "Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam"
+    orcid: "https://orcid.org/0009-0004-7024-5166"
+  - family-names: Nguyen
+    given-names: Vu Minh Anh
+    affiliation: "Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam"
+    orcid: "https://orcid.org/0009-0007-8206-3329"
+  - family-names: Nguyen Quoc
+    given-names: Trung
+    affiliation: "Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam"
+  - family-names: Nguyen Xuan
+    given-names: Huy
+    affiliation: "Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam"
+  - family-names: Truong Hoang
+    given-names: Vinh
+    affiliation: "Faculty of Information Technology, Ho Chi Minh City Open University, Ho Chi Minh City, Vietnam"
+repository-code: "https://github.com/highptest1-36/journal_ChapterBook3"
+keywords:
+  - edge computing
+  - vision language model
+  - retrieval augmented generation
+  - workplace safety
+  - embedded inference
+  - Jetson Orin Nano
+preferred-citation:
+  type: unpublished
+  title: "Feasibility of offline workplace safety assistance with vision language models and document retrieval on an 8 GB edge device"
+  notes: "Manuscript submitted to Results in Engineering"
+  year: 2026
+  authors:
+    - family-names: Ha
+      given-names: Cao-Phuc
+    - family-names: Nguyen
+      given-names: Vu Minh Anh
+    - family-names: Nguyen Quoc
+      given-names: Trung
+    - family-names: Nguyen Xuan
+      given-names: Huy
+    - family-names: Truong Hoang
+      given-names: Vinh

@@ -1,0 +1,5 @@
+workload,power_w,gpu_utilisation_pct,temperature_c,time_per_query_s,energy_per_query_j
+idle,6.2,0,53.8,,
+VLM on CPU,6.7,0,53.8,193.5,1297
+LLM on GPU,14.5,80,59.0,11.5,166
+complete system (separate power run),7.0,8,54.5,136.8,958
